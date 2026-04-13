@@ -1,0 +1,86 @@
+export const cognitiveDistortions = [
+  {
+    id: 'catastrophisation',
+    name: 'Catastrophisation',
+    description: '"Et si le pire arrivait ?"',
+    icon: '🌪️',
+  },
+  {
+    id: 'tout-ou-rien',
+    name: 'Tout ou rien',
+    description: '"Je suis nul."',
+    icon: '😵',
+  },
+  {
+    id: 'raisonnement-emotionnel',
+    name: 'Raisonnement émotionnel',
+    description: '"Je ressens ça, donc ça doit être vrai."',
+    icon: '💭',
+  },
+  {
+    id: 'amplification',
+    name: 'Amplification du négatif',
+    description: '"J\'ai tout gâché."',
+    icon: '⊖',
+  },
+  {
+    id: 'disqualification',
+    name: 'Disqualification du positif',
+    description: '"Ils ne le pensaient pas vraiment."',
+    icon: '➕',
+  },
+  {
+    id: 'inference-arbitraire',
+    name: 'Inférence arbitraire',
+    description: '"Elle ne m\'a pas dit bonjour donc elle me hait."',
+    icon: '⚖️',
+  },
+  {
+    id: 'premonition',
+    name: 'Prémonition',
+    description: '"Je vais échouer à mon examen."',
+    icon: '🔮',
+  },
+  {
+    id: 'lecture-mentale',
+    name: 'Lecture mentale',
+    description: '"Il ne veut pas me parler."',
+    icon: '🧠',
+  },
+  {
+    id: 'autocritique',
+    name: 'Autocritique',
+    description: '"C\'est ma faute."',
+    icon: '🎯',
+  },
+  {
+    id: 'blame',
+    name: 'Blâme',
+    description: '"C\'est leur faute."',
+    icon: '👥',
+  },
+  {
+    id: 'abstraction-selective',
+    name: 'Abstraction sélective',
+    description: '"Rien de bien ne s\'est produit aujourd\'hui"',
+    icon: '🔍',
+  },
+  {
+    id: 'surgeneralisation',
+    name: 'Surgénéralisation',
+    description: '"Personne ne m\'aime."',
+    icon: '🔗',
+  },
+  {
+    id: 'etiquetage',
+    name: 'Étiquetage',
+    description: '"Je suis un raté."',
+    icon: '🏷️',
+  },
+  {
+    id: 'fausses-obligations',
+    name: 'Fausses obligations',
+    description: '"J\'aurais dû faire ça."',
+    icon: '📋',
+  },
+];
