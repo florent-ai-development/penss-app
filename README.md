@@ -2,6 +2,19 @@
 
 Une application mobile gratuite et sans backend pour le suivi psychologique basée sur les principes de la Thérapie Cognitive et Comportementale (TCC).
 
+## Start the project
+
+Install dependencies
+```bash
+npm i
+```
+
+Start the project
+
+```bash
+npm run dev
+```
+
 ## 🌟 Fonctionnalités
 
 ### 1. **Les Colonnes de Beck**
